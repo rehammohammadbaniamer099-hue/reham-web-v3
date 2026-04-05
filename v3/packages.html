@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحزم والعروض — Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo1.png" alt="Loving Homes"></a>
+  </div>
+  <button onclick="openSearch()" style="position:absolute;left:110px;background:rgba(255,255,255,0.07);border:1px solid rgba(59,130,246,0.25);border-radius:10px;padding:9px 14px;color:#ccdaf7;font-size:1rem;cursor:pointer;transition:all 0.3s" title="بحث">🔍</button>
+  <div class="site-title">
+    <h1> Loving Homes</h1>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="rooms.html">الغرف والمرافق</a>
+  <a href="spa.html">صالون الحلاقة والمنتجع</a>
+  <a href="vet.html">الخدمات البيطرية</a>
+  <a href="outdoor.html">الأنشطة الخارجية</a>
+  <a href="packages.html">الحزم والعروض</a>
+  <a href="custom.html">الحزم المخصصة</a>
+  <a href="contact.html">التواصل معنا</a>
+</nav>
+
+<main>
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="section-tag">عروض حصرية</div>
+  <h2 class="section-title">الحزم والعروض المميزة</h2>
+  <p>اختر الحزمة المناسبة لكلبك واستمتع بتوفير أكبر مقارنة بحجز الخدمات منفردة</p>
+  <div class="divider"></div>
+</div>
+
+<!-- PACKAGES -->
+<div class="packages-container">
+
+  <div class="package-card fade-in">
+    <img src="images/3.jpg" alt="حزمة اليوم">
+    <div class="pkg-body">
+      <h3> الحزمة اليومية</h3>
+      <p>مناسبة للكلاب التي تقضي يوماً واحداً في الفندق. توفر هذه الحزمة أنشطة ممتعة ومساحات للعب تساعد كلبك على قضاء يوم مليء بالحركة والطاقة.</p>
+      <ul class="pkg-includes">
+        <li>المشي مرتين يوميًا</li>
+        <li>منطقة لعب خارجية</li>
+        <li>مسار للرشاقة والأنشطة</li>
+        <li>إمكانية الحفر واللعب في الرمل</li>
+      </ul>
+      <div class="pkg-footer">
+        <span class="pkg-price">45$</span>
+        <button onclick="openPackageBooking('الحزمة اليومية')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="package-card featured fade-in" style="animation-delay:0.15s">
+    <div class="pkg-ribbon"> الأكثر شعبية</div>
+    <img src="images/1.jpg" alt="الحزمة المميزة">
+    <div class="pkg-body">
+      <h3> الحزمة المميزة</h3>
+      <p>توفر هذه الحزمة تجربة فاخرة للكلب داخل الفندق، حيث يحصل على أنشطة متعددة ومساحة خاصة بالإضافة إلى متابعة يومية لصاحب الحيوان الأليف.</p>
+      <ul class="pkg-includes">
+        <li>المشي أربع مرات يوميًا أو ممارسة أربعة أنشطة</li>
+        <li>مساحة عشب خاصة</li>
+        <li>تحديثات وصور يومية لصاحب الكلب</li>
+        <li>مكافآت خاصة وفق الاتفاق مع صاحب الحيوان الأليف</li>
+      </ul>
+      <div class="pkg-footer">
+        <span class="pkg-price">120$</span>
+        <button onclick="openPackageBooking('الحزمة المميزة')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="package-card fade-in" style="animation-delay:0.3s">
+    <img src="images/2.jpg" alt="الحزمة الكلاسيكية">
+    <div class="pkg-body">
+      <h3> الحزمة الكلاسيكية</h3>
+      <p>حزمة متوازنة توفر الرعاية اليومية والأنشطة المناسبة للكلاب، مع أماكن مخصصة للعب والاسترخاء بالإضافة إلى خدمات العناية والتنظيف.</p>
+      <ul class="pkg-includes">
+        <li>المشي ثلاث مرات يوميًا أو ممارسة ثلاثة أنشطة</li>
+        <li>حظيرة لعب داخلية</li>
+        <li>منطقة مريحة للاسترخاء</li>
+        <li>جلسة حلاقة وتنظيف</li>
+      </ul>
+      <div class="pkg-footer">
+        <span class="pkg-price">85$</span>
+        <button onclick="openPackageBooking('الحزمة الكلاسيكية')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+<!-- COMPARISON NOTE -->
+<div style="max-width:800px;margin:0 auto 60px;padding:0 40px;text-align:center">
+  <div style="background:rgba(59,130,246,0.07);border:1px solid rgba(59,130,246,0.2);border-radius:18px;padding:35px">
+    <h3 style="color:var(--white);font-family:'Cairo',sans-serif;font-size:1.3rem;font-weight:800;margin-bottom:12px"> لا تجد ما يناسبك؟</h3>
+    <p style="color:var(--gray);line-height:1.8;margin-bottom:20px">يمكننا تصميم حزمة مخصصة تماماً لاحتياجات كلبك. تواصل معنا أو زر صفحة الحزم المخصصة لتفاصيل أكثر.</p>
+    <a href="custom.html" class="btn-primary" style="text-decoration:none">تصميم حزمة مخصصة →</a>
+  </div>
+</div>
+
+</main>
+
+<!-- PACKAGE BOOKING MODAL -->
+<div id="packageModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closePackageBooking()">✕</span>
+    <h2> حجز الحزمة</h2>
+    <form onsubmit="confirmPackageBooking(event)">
+      <input type="text" placeholder="اسم المالك" required>
+      <input type="text" placeholder="اسم الكلب" required>
+      <input type="text" placeholder="سلالة الكلب" required>
+      <label>تاريخ البدء</label>
+      <input type="date" required>
+      <label>اختر الحزمة</label>
+      <select id="packageSelect">
+        <option> الحزمة اليومية </option>
+        <option>الحزمة المميزة</option>
+        <option>الحزمة الكلاسيكية   </option>
+      </select>
+      <button type="submit"> تأكيد الحجز</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2> Loving Homes</h2>
+      <p>المكان الأول لرعاية كلبك في هونج كونج</p>
+    </div>
+        <div class="footer-links">
+      <a href="rooms.html">الغرف</a>
+      <a href="spa.html">المنتجع</a>
+      <a href="vet.html">الطب البيطري</a>
+      <a href="outdoor.html">الأنشطة</a>
+      <a href="packages.html">الحزم</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="social">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="images/instaa.jpg" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="images/face.jpg" alt="facebook" class="social-icon">
+  </a>
+  <a href="https://www.x.com" target="_blank">
+    <img src="images/x.jpg" alt="Twitter" class="social-icon">
+  </a>
+    </div>
+    <p class="copyright">© 2026 Loving Homes — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+
+<!-- SEARCH BAR -->
+<div id="searchOverlay" style="display:none;position:fixed;inset:0;background:rgba(5,13,26,0.92);z-index:9000;backdrop-filter:blur(12px);align-items:flex-start;justify-content:center;padding-top:120px">
+  <div style="width:100%;max-width:600px;padding:0 20px">
+    <div style="position:relative">
+      <input id="searchInput" type="text" placeholder="ابحث في الموقع..." 
+        style="width:100%;padding:16px 50px 16px 20px;background:rgba(255,255,255,0.08);border:1px solid rgba(59,130,246,0.4);border-radius:14px;color:#fff;font-family:'Tajawal',sans-serif;font-size:1.1rem;outline:none;direction:rtl">
+      <span onclick="closeSearch()" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);cursor:pointer;color:#6b7a99;font-size:1.2rem">✕</span>
+    </div>
+    <div id="searchResults" style="margin-top:16px;display:flex;flex-direction:column;gap:10px"></div>
+    <p style="color:#6b7a99;font-size:0.82rem;margin-top:18px;text-align:center">اضغط ESC للإغلاق</p>
+  </div>
+</div>
+
+<div id="sideToolbar">
+  <button class="tool-btn" id="btnZoomIn"    data-tip="تكبير">＋</button>
+  <div style="text-align:center;font-size:0.65rem;color:var(--gray)" id="fontSizeLabel">100%</div>
+  <button class="tool-btn" id="btnZoomOut"   data-tip="تصغير">－</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTheme"     data-tip="الوضع الفاتح">☀️</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTTS"       data-tip="قراءة النص بصوت">🔊</button>
+  <div class="tool-divider"></div>
+</div>
+</body>
+</html>

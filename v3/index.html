@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loving Homes — فندق الكلاب الفاخر</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<div id="searchOverlay">
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="ابحث في الموقع...">
+    <div id="searchResults"></div>
+    <button onclick="closeSearch()">إغلاق</button>
+  </div>
+</div>
+<body>
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo1.png" alt="Loving Homes"></a>
+  </div>
+  <button onclick="openSearch()" style="position:absolute;left:110px;background:rgba(255,255,255,0.07);border:1px solid rgba(59,130,246,0.25);border-radius:10px;padding:9px 14px;color:#ccdaf7;font-size:1rem;cursor:pointer;transition:all 0.3s" title="بحث">🔍</button>
+  <div class="site-title">
+    <h1> Loving Homes</h1>
+  </div>
+</header>
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="rooms.html">الغرف والمرافق</a>
+  <a href="spa.html">صالون الحلاقة والمنتجع</a>
+  <a href="vet.html">الخدمات البيطرية</a>
+  <a href="outdoor.html">الأنشطة الخارجية</a>
+  <a href="packages.html">الحزم والعروض</a>
+  <a href="custom.html">الحزم المخصصة</a>
+  <a href="contact.html">التواصل معنا</a>
+</nav>
+
+<section class="intro-section">
+  <span class="intro-badge">مرحبًا بك في فندق الحيوانات</span>
+  <h1 class="intro-title">أفضل رعاية لحيوانك الأليف</h1>
+  <p class="intro-subtitle">
+    نقدم خدمات متكاملة تشمل الإقامة، العناية، الأنشطة، والرعاية الطبية
+  </p>
+  <div class="intro-actions">
+    <a href="rooms.html" class="btn-primary">استعرض الغرف</a>
+    <a href="packages.html" class="btn-outline">شاهد الحزم</a>
+  </div>
+</section>
+
+<section class="video-section">
+  <h2>شاهد كيف نعتني بكلبك</h2>
+  <video controls>
+    <source src="vid/vid.mp4" type="video/mp4">
+  </video>
+</section>
+
+<section class="features-section">
+  <div class="section-header">
+    <h2 class="section-title-main">كل ما يحتاجه كلبك في مكان واحد</h2>
+    <p class="section-desc">نقدم باقة متكاملة من الخدمات الاحترافية المصممة خصيصاً لراحة وسعادة كلبك</p>
+  </div>
+
+  <div class="features-grid">
+    <a href="rooms.html" class="feature-card fade-in" style="animation-delay:0s">
+      <h3>الغرف الفاخرة</h3>
+      <p>غرف مجهزة بأنظمة تدفئة وتبريد تحت الأرضية وشاشات تلفزيون لضمان أقصى درجات الراحة لكلبك.</p>
+      <span class="feature-link">استعراض الغرف ←</span>
+    </a>
+    <a href="spa.html" class="feature-card fade-in" style="animation-delay:0.1s">
+      <h3>صالون الحلاقة والمنتجع</h3>
+      <p>جلسات استحمام وتنظيف وحلاقة واسترخاء بأيدي متخصصين للحفاظ على مظهر كلبك وصحته.</p>
+      <span class="feature-link">اكتشف الخدمات ←</span>
+    </a>
+    <a href="vet.html" class="feature-card fade-in" style="animation-delay:0.2s">
+      <h3>الرعاية البيطرية</h3>
+      <p>أطباء بيطريون متخصصون متاحون 24/7 لمتابعة صحة كلبك وتقديم الرعاية الطبية الفورية.</p>
+      <span class="feature-link">تعرف على الأطباء ←</span>
+    </a>
+    <a href="outdoor.html" class="feature-card fade-in" style="animation-delay:0.3s">
+      <h3>الأنشطة الخارجية</h3>
+      <p>مراعي عشب طبيعية، مسارات مشي، وجلسات تدريب ممتعة لإبقاء كلبك نشيطاً وسعيداً.</p>
+      <span class="feature-link">استعراض الأنشطة ←</span>
+    </a>
+    <a href="packages.html" class="feature-card fade-in" style="animation-delay:0.4s">
+      <h3>حزم مميزة</h3>
+      <p>باقات شاملة مصممة لتلبية احتياجات مختلفة، من الزيارة اليومية إلى الإقامة الأسبوعية الكاملة.</p>
+      <span class="feature-link">استعراض الحزم ←</span>
+    </a>
+    <a href="custom.html" class="feature-card fade-in" style="animation-delay:0.5s">
+      <h3>حزم مخصصة</h3>
+      <p>لديك متطلبات خاصة؟ نصمم لك حزمة رعاية فريدة تناسب كلبك واحتياجاته بالضبط.</p>
+      <span class="feature-link">طلب حزمة مخصصة ←</span>
+    </a>
+  </div>
+</section>
+<section class="reviews">
+
+  <h2>آراء العملاء</h2>
+
+  <div class="reviews-box">
+
+    <div class="review">
+      <p>خدمة ممتازة وكلبي كان مرتاح جدًا.</p>
+      <span>⭐️⭐️⭐️⭐️⭐️</span>
+      <small>سارة</small>
+    </div>
+
+    <div class="review">
+      <p>أفضل مكان جربته للحيوانات.</p>
+      <span>⭐️⭐️⭐️⭐️⭐️</span>
+      <small>محمد</small>
+    </div>
+
+    <div class="review">
+      <p>تعامل رائع وخدمة سريعة.</p>
+      <span>⭐️⭐️⭐️⭐️⭐️</span>
+      <small>ليلى</small>
+    </div>
+
+  </div>
+
+</section>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2> Loving Homes</h2>
+      <p>المكان الأول لرعاية كلبك في هونج كونج</p>
+    </div>
+    <div class="footer-links">
+      <a href="rooms.html">الغرف</a>
+      <a href="spa.html">المنتجع</a>
+      <a href="vet.html">الطب البيطري</a>
+      <a href="outdoor.html">الأنشطة</a>
+      <a href="packages.html">الحزم</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="social">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="images/instaa.jpg" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="images/face.jpg" alt="facebook" class="social-icon">
+  </a>
+  <a href="https://www.x.com" target="_blank">
+    <img src="images/x.jpg" alt="Twitter" class="social-icon">
+  </a>
+    </div>
+    <p class="copyright">© 2026 Loving Homes — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+<div id="searchOverlay" style="display:none;position:fixed;inset:0;background:rgba(5,13,26,0.92);z-index:9000;backdrop-filter:blur(12px);align-items:flex-start;justify-content:center;padding-top:120px">
+  <div style="width:100%;max-width:600px;padding:0 20px">
+    <div style="position:relative">
+      <input id="searchInput" type="text" placeholder="ابحث في الموقع..." 
+        style="width:100%;padding:16px 50px 16px 20px;background:rgba(255,255,255,0.08);border:1px solid rgba(59,130,246,0.4);border-radius:14px;color:#fff;font-family:'Tajawal',sans-serif;font-size:1.1rem;outline:none;direction:rtl">
+      <span onclick="closeSearch()" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);cursor:pointer;color:#6b7a99;font-size:1.2rem">✕</span>
+    </div>
+    <div id="searchResults" style="margin-top:16px;display:flex;flex-direction:column;gap:10px"></div>
+    <p style="color:#6b7a99;font-size:0.82rem;margin-top:18px;text-align:center">اضغط ESC للإغلاق</p>
+  </div>
+</div>
+
+<div id="sideToolbar">
+  <button class="tool-btn" id="btnZoomIn"    data-tip="تكبير">＋</button>
+  <div style="text-align:center;font-size:0.65rem;color:var(--gray)" id="fontSizeLabel">100%</div>
+  <button class="tool-btn" id="btnZoomOut"   data-tip="تصغير">－</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTheme"     data-tip="الوضع الفاتح">☀️</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTTS"       data-tip="قراءة النص بصوت">🔊</button>
+  <div class="tool-divider"></div>
+</div>
+</body>
+</html>

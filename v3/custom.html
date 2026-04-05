@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحزم المخصصة — Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo1.png" alt="Loving Homes"></a>
+  </div>
+  <button onclick="openSearch()" style="position:absolute;left:110px;background:rgba(255,255,255,0.07);border:1px solid rgba(59,130,246,0.25);border-radius:10px;padding:9px 14px;color:#ccdaf7;font-size:1rem;cursor:pointer;transition:all 0.3s" title="بحث">🔍</button>
+  <div class="site-title">
+    <h1> Loving Homes</h1>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="rooms.html">الغرف والمرافق</a>
+  <a href="spa.html">صالون الحلاقة والمنتجع</a>
+  <a href="vet.html">الخدمات البيطرية</a>
+  <a href="outdoor.html">الأنشطة الخارجية</a>
+  <a href="packages.html">الحزم والعروض</a>
+  <a href="custom.html">الحزم المخصصة</a>
+  <a href="contact.html">التواصل معنا</a>
+</nav>
+
+<main>
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="section-tag">تجربة فريدة</div>
+  <h2 class="section-title">الحزم المخصصة</h2>
+  <p>لأن كل كلب مختلف ولديه احتياجاته الخاصة — نصنع لك حزمة رعاية مصممة خصيصاً</p>
+</div>
+
+<div class="custom-section">
+
+  <!-- INFO CARDS -->
+  <div class="custom-intro">
+    <div class="custom-info-card fade-in">
+      <div>
+        <h4>إقامات طويلة</h4>
+        <p>هل ستغادر لأسابيع أو أشهر؟ نصمم لك برنامجاً كاملاً لرعاية كلبك طوال فترة غيابك بأسعار خاصة.</p>
+      </div>
+    </div>
+    <div class="custom-info-card fade-in" style="animation-delay:0.1s">
+      <div>
+        <h4>متطلبات طبية خاصة</h4>
+        <p>كلبك يحتاج دواء يومياً أو رعاية خاصة؟ فريقنا الطبي مستعد لتلبية أي متطلبات صحية.</p>
+      </div>
+    </div>
+    <div class="custom-info-card fade-in" style="animation-delay:0.2s">
+      <div>
+        <h4>برامج تدريب مخصصة</h4>
+        <p>نصمم برامج تدريب متقدمة تناسب سلالة كلبك وعمره ومستوى تدريبه الحالي.</p>
+      </div>
+    </div>
+    <div class="custom-info-card fade-in" style="animation-delay:0.3s">
+      <div>
+        <h4>رعاية VIP فائقة</h4>
+        <p>خدمة شخصية من الدرجة الأولى مع مشرف مخصص طوال اليوم وتقارير مفصلة يومية.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOM REQUEST FORM -->
+  <div class="custom-form-card fade-in">
+    <h3> طلب حزمة مخصصة</h3>
+    <p>أخبرنا بتفاصيل كلبك واحتياجاته الخاصة وسيتواصل معك فريقنا خلال 24 ساعة لتصميم الحزمة المثالية.</p>
+
+    <div class="form-group">
+      <label>اسمك الكريم</label>
+      <input type="text" id="customName" placeholder="اسمك الكامل">
+    </div>
+    <div class="form-group">
+      <label>رقم التواصل</label>
+      <input type="text" id="customPhone" placeholder="رقم الهاتف أو واتساب">
+    </div>
+    <div class="form-group">
+      <label>مدة الإقامة المتوقعة</label>
+      <select style="width:100%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:12px 16px;color:var(--white);font-family:'Tajawal',sans-serif;outline:none;direction:rtl">
+        <option style="background:#0d2144">أسبوع إلى أسبوعين</option>
+        <option style="background:#0d2144">شهر واحد</option>
+        <option style="background:#0d2144">أكثر من شهر</option>
+        <option style="background:#0d2144">إقامة دائمة</option>
+        <option style="background:#0d2144">أخرى</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>تفاصيل ملاحظاتك وطلباتك الخاصة</label>
+      <textarea id="customNotes" placeholder="أخبرنا عن كلبك: سلالته، عمره، أي متطلبات طبية، تفضيلاته الغذائية، وأي ملاحظات خاصة تريد مشاركتها..."></textarea>
+    </div>
+    <button class="submit-btn" onclick="submitCustomNotes()"> إرسال الطلب</button>
+  </div>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2> Loving Homes</h2>
+      <p>المكان الأول لرعاية كلبك في هونج كونج</p>
+    </div>
+    <div class="footer-links">
+      <a href="rooms.html">الغرف</a>
+      <a href="spa.html">المنتجع</a>
+      <a href="vet.html">الطب البيطري</a>
+      <a href="outdoor.html">الأنشطة</a>
+      <a href="packages.html">الحزم</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="social">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="images/instaa.jpg" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="images/face.jpg" alt="facebook" class="social-icon">
+  </a>
+  <a href="https://www.x.com" target="_blank">
+    <img src="images/x.jpg" alt="Twitter" class="social-icon">
+  </a>
+    </div>
+    <p>© 2026 Loving Homes — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+
+<!-- SEARCH BAR -->
+<div id="searchOverlay" style="display:none;position:fixed;inset:0;background:rgba(5,13,26,0.92);z-index:9000;backdrop-filter:blur(12px);align-items:flex-start;justify-content:center;padding-top:120px">
+  <div style="width:100%;max-width:600px;padding:0 20px">
+    <div style="position:relative">
+      <input id="searchInput" type="text" placeholder="ابحث في الموقع..." 
+        style="width:100%;padding:16px 50px 16px 20px;background:rgba(255,255,255,0.08);border:1px solid rgba(59,130,246,0.4);border-radius:14px;color:#fff;font-family:'Tajawal',sans-serif;font-size:1.1rem;outline:none;direction:rtl">
+      <span onclick="closeSearch()" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);cursor:pointer;color:#6b7a99;font-size:1.2rem">✕</span>
+    </div>
+    <div id="searchResults" style="margin-top:16px;display:flex;flex-direction:column;gap:10px"></div>
+    <p style="color:#6b7a99;font-size:0.82rem;margin-top:18px;text-align:center">اضغط ESC للإغلاق</p>
+  </div>
+</div>
+
+<div id="sideToolbar">
+  <button class="tool-btn" id="btnZoomIn"    data-tip="تكبير">＋</button>
+  <div style="text-align:center;font-size:0.65rem;color:var(--gray)" id="fontSizeLabel">100%</div>
+  <button class="tool-btn" id="btnZoomOut"   data-tip="تصغير">－</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTheme"     data-tip="الوضع الفاتح">☀️</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTTS"       data-tip="قراءة النص بصوت">🔊</button>
+  <div class="tool-divider"></div>
+</div>
+</body>
+</html>

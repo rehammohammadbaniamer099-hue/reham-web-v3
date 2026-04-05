@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صالون الحلاقة والمنتجع — Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo1.png" alt="Loving Homes"></a>
+  </div>
+  <button onclick="openSearch()" style="position:absolute;left:110px;background:rgba(255,255,255,0.07);border:1px solid rgba(59,130,246,0.25);border-radius:10px;padding:9px 14px;color:#ccdaf7;font-size:1rem;cursor:pointer;transition:all 0.3s" title="بحث">🔍</button>
+  <div class="site-title">
+    <h1> Loving Homes</h1>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="rooms.html">الغرف والمرافق</a>
+  <a href="spa.html">صالون الحلاقة والمنتجع</a>
+  <a href="vet.html">الخدمات البيطرية</a>
+  <a href="outdoor.html">الأنشطة الخارجية</a>
+  <a href="packages.html">الحزم والعروض</a>
+  <a href="custom.html">الحزم المخصصة</a>
+  <a href="contact.html">التواصل معنا</a>
+</nav>
+
+<main>
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="section-tag">جمال وعناية</div>
+  <h2 class="section-title">صالون الحلاقة والمنتجع</h2>
+  <p>نحن نؤمن أن كلبك يستحق أفضل رعاية. فريقنا من المتخصصين المدربين يستخدم أفضل المنتجات الآمنة لإبراز جمال كلبك.</p>
+  <div class="divider"></div>
+</div>
+
+<!-- SPA SERVICES -->
+<div class="services">
+
+  <div class="service fade-in">
+    <div class="service-img-wrap">
+      <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=600" alt="استحمام">
+    </div>
+    <div class="service-body">
+      <h3> الاستحمام والتنظيف الكامل</h3>
+      <p>خدمة استحمام متكاملة باستخدام شامبو وبلسم خاص بالكلاب، مناسب لجميع أنواع الفراء. تشمل الخدمة تنظيف الآذان وقص الأظافر وتجفيف الفراء بعناية.</p>
+      <div class="service-price-row">
+        <span class="price">20$</span>
+        <button onclick="openSpaBooking('الاستحمام والتنظيف الكامل')">احجز الخدمة</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="service fade-in" style="animation-delay:0.15s">
+    <div class="service-img-wrap">
+      <img src="images/cut.jpg" alt="حلاقة">
+    </div>
+    <div class="service-body">
+      <h3> الحلاقة والعناية بالفراء</h3>
+      <p>يتم قص وتنسيق شعر كلبك بأسلوب يناسب سلالته الخاصة. يستخدم حلاقنا أدوات معقمة ومخصصة لضمان راحة الكلب وجمال المظهر النهائي.</p>
+      <div class="service-price-row">
+        <span class="price">25$</span>
+        <button onclick="openSpaBooking('الحلاقة والعناية بالفراء')">احجز الخدمة</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="service fade-in" style="animation-delay:0.3s">
+    <div class="service-img-wrap">
+      <img src="images/relax.jpg" alt="منتجع">
+    </div>
+    <div class="service-body">
+      <h3> جلسة الاسترخاء في المنتجع</h3>
+      <p>تجربة استرخاء فريدة تشمل تنظيفاً لطيفاً بالماء الدافئ، تدليكاً خفيفاً يساعد على الاسترخاء، وعلاجات الفراء المغذية لإبراز لمعان وصحة جلد كلبك.</p>
+      <div class="service-price-row">
+        <span class="price">30$</span>
+        <button onclick="openSpaBooking('جلسة الاسترخاء في المنتجع')">احجز الخدمة</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- EXTRA INFO -->
+<div style="max-width:900px;margin:0 auto 60px;padding:0 40px">
+  <div style="background:rgba(201,168,76,0.07);border:1px solid rgba(201,168,76,0.2);border-radius:18px;padding:35px;text-align:center">
+    <h3 style="color:var(--gold-light);font-family:'Cairo',sans-serif;font-size:1.4rem;margin-bottom:15px"> نصيحة من فريقنا</h3>
+    <p style="color:var(--light-2);line-height:1.9;max-width:650px;margin:0 auto;font-size:0.95rem">
+      ننصح بحجز جلسة الاستحمام والتنظيف مرة أسبوعياً على الأقل للحفاظ على صحة فراء كلبك وجلده.
+      الكلاب ذات الفراء الطويل تستفيد أكثر من جلسة الحلاقة كل 4-6 أسابيع. للاستفسار عن البرنامج المناسب لسلالة كلبك، تواصل معنا عبر صفحة <a href="contact.html" style="color:var(--accent-glow)">الاتصال</a>.
+    </p>
+  </div>
+</div>
+
+</main>
+
+<!-- SPA BOOKING MODAL -->
+<div id="spaModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeSpaBooking()">✕</span>
+    <h2> حجز خدمة المنتجع</h2>
+    <form onsubmit="confirmSpaBooking(event)">
+      <input type="text" placeholder="اسم المالك" required>
+      <input type="text" placeholder="اسم الكلب" required>
+      <input type="text" placeholder="سلالة الكلب (مهم لتحديد الأسلوب)" required>
+      <label>تاريخ الحجز</label>
+      <input type="date" required>
+      <label>اختر الخدمة</label>
+      <select id="serviceSelect">
+        <option>الاستحمام والتنظيف الكامل</option>
+        <option>الحلاقة والعناية بالفراء</option>
+        <option>جلسة الاسترخاء في المنتجع</option>
+      </select>
+      <button type="submit"> تأكيد الحجز</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2> Loving Homes</h2>
+      <p>المكان الأول لرعاية كلبك في هونج كونج</p>
+    </div>
+        <div class="footer-links">
+      <a href="rooms.html">الغرف</a>
+      <a href="spa.html">المنتجع</a>
+      <a href="vet.html">الطب البيطري</a>
+      <a href="outdoor.html">الأنشطة</a>
+      <a href="packages.html">الحزم</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="social">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="images/instaa.jpg" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="images/face.jpg" alt="facebook" class="social-icon">
+  </a>
+  <a href="https://www.x.com" target="_blank">
+    <img src="images/x.jpg" alt="Twitter" class="social-icon">
+  </a>
+    </div>
+    <p class="copyright">© 2026 Loving Homes — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+
+<!-- SEARCH BAR -->
+<div id="searchOverlay" style="display:none;position:fixed;inset:0;background:rgba(5,13,26,0.92);z-index:9000;backdrop-filter:blur(12px);align-items:flex-start;justify-content:center;padding-top:120px">
+  <div style="width:100%;max-width:600px;padding:0 20px">
+    <div style="position:relative">
+      <input id="searchInput" type="text" placeholder="ابحث في الموقع..." 
+        style="width:100%;padding:16px 50px 16px 20px;background:rgba(255,255,255,0.08);border:1px solid rgba(59,130,246,0.4);border-radius:14px;color:#fff;font-family:'Tajawal',sans-serif;font-size:1.1rem;outline:none;direction:rtl">
+      <span onclick="closeSearch()" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);cursor:pointer;color:#6b7a99;font-size:1.2rem">✕</span>
+    </div>
+    <div id="searchResults" style="margin-top:16px;display:flex;flex-direction:column;gap:10px"></div>
+    <p style="color:#6b7a99;font-size:0.82rem;margin-top:18px;text-align:center">اضغط ESC للإغلاق</p>
+  </div>
+</div>
+
+<div id="sideToolbar">
+  <button class="tool-btn" id="btnZoomIn"    data-tip="تكبير">＋</button>
+  <div style="text-align:center;font-size:0.65rem;color:var(--gray)" id="fontSizeLabel">100%</div>
+  <button class="tool-btn" id="btnZoomOut"   data-tip="تصغير">－</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTheme"     data-tip="الوضع الفاتح">☀️</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTTS"       data-tip="قراءة النص بصوت">🔊</button>
+  <div class="tool-divider"></div>
+</div>
+</body>
+</html>

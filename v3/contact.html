@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التواصل معنا — Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo1.png" alt="Loving Homes"></a>
+  </div>
+  <button onclick="openSearch()" style="position:absolute;left:110px;background:rgba(255,255,255,0.07);border:1px solid rgba(59,130,246,0.25);border-radius:10px;padding:9px 14px;color:#ccdaf7;font-size:1rem;cursor:pointer;transition:all 0.3s" title="بحث">🔍</button>
+  <div class="site-title">
+    <h1> Loving Homes</h1>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="rooms.html">الغرف والمرافق</a>
+  <a href="spa.html">صالون الحلاقة والمنتجع</a>
+  <a href="vet.html">الخدمات البيطرية</a>
+  <a href="outdoor.html">الأنشطة الخارجية</a>
+  <a href="packages.html">الحزم والعروض</a>
+  <a href="custom.html">الحزم المخصصة</a>
+  <a href="contact.html">التواصل معنا</a>
+</nav>
+
+<main>
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="section-tag">نحن هنا لمساعدتك</div>
+  <h2 class="section-title">تواصل معنا</h2>
+  <p>فريقنا جاهز للإجابة على جميع استفساراتك ومساعدتك في اختيار الخدمة المناسبة لكلبك</p>
+</div>
+
+<div class="contact-section">
+
+  <!-- CONTACT INFO SIDE -->
+  <div class="contact-info">
+
+    <div class="contact-info-card fade-in">
+      <h4>العنوان</h4>
+      <p>المنطقة المركزية، هونج كونج<br>شارع الحيوانات الأليفة، المبنى A، الطابق الثاني</p>
+    </div>
+
+    <div class="contact-info-card fade-in" style="animation-delay:0.1s">
+      <h4>الهاتف والواتساب</h4>
+      <p>+852 1234 5678<br>متاح من 7 صباحاً حتى 10 مساءً يومياً</p>
+    </div>
+
+    <div class="contact-info-card fade-in" style="animation-delay:0.2s">
+      <h4>البريد الإلكتروني</h4>
+      <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="41282f272e012d2e37282f26292e2c24326f292a">lovinghomes00@gmail.com</a>
+    </div>
+
+    <div class="contact-info-card fade-in" style="animation-delay:0.3s">
+      <h4>أوقات العمل</h4>
+      <p>السبت — الخميس: 7ص — 9م<br>الجمعة: 9ص — 6م<br>الطوارئ: 24/7</p>
+    </div>
+
+    <div class="contact-info-card fade-in" style="animation-delay:0.4s;background:rgba(59,130,246,0.07);border-color:rgba(59,130,246,0.2)">
+      <h4>طوارئ بيطرية</h4>
+      <p style="color:var(--accent-glow);font-weight:600">+852 9999 8888<br><span style="color:var(--gray);font-weight:400">متوفر 24 ساعة / 7 أيام</span></p>
+    </div>
+
+  </div>
+
+  <!-- CONTACT FORM SIDE -->
+  <div class="contact-form-card fade-in">
+    <h3> أرسل لنا رسالة</h3>
+
+    <div class="form-group">
+      <label>الاسم الكامل</label>
+      <input type="text" id="fullName" placeholder="اكتب اسمك الكامل">
+    </div>
+    <div class="form-group">
+      <label>البريد الإلكتروني</label>
+      <input type="email" id="email" placeholder="your@email.com">
+    </div>
+    <div class="form-group">
+      <label>رقم الهاتف (اختياري)</label>
+      <input type="text" id="phone" placeholder="+852 XXXX XXXX">
+    </div>
+    <div class="form-group">
+      <label>الموضوع</label>
+      <select id="subject" style="width:100%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:10px;padding:12px 16px;color:var(--white);font-family:'Tajawal',sans-serif;outline:none;direction:rtl">
+        <option style="background:#0d2144">استفسار عن الغرف</option>
+        <option style="background:#0d2144">استفسار عن الخدمات</option>
+        <option style="background:#0d2144">طلب حزمة مخصصة</option>
+        <option style="background:#0d2144">مشكلة أو شكوى</option>
+        <option style="background:#0d2144">اقتراح</option>
+        <option style="background:#0d2144">أخرى</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>رسالتك</label>
+      <textarea id="message" placeholder="اكتب رسالتك هنا بكل التفاصيل..."></textarea>
+    </div>
+    <button class="submit-btn" onclick="submitContactForm()"> إرسال الرسالة</button>
+  </div>
+
+</div>
+
+<!-- FAQ SECTION -->
+<div style="max-width:900px;margin:0 auto 60px;padding:0 40px">
+  <div style="text-align:center;margin-bottom:35px">
+    <div class="section-tag">أسئلة شائعة</div>
+    <h3 style="color:var(--white);font-family:'Cairo',sans-serif;font-size:1.7rem;font-weight:800;margin-top:12px">الأسئلة الأكثر شيوعاً</h3>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:14px">
+    <details style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:22px;cursor:pointer;transition:all 0.3s">
+      <summary style="color:var(--white);font-weight:700;font-family:'Cairo',sans-serif;list-style:none;display:flex;justify-content:space-between;align-items:center">
+        هل يمكنني زيارة كلبي أثناء إقامته؟
+        <span style="color:var(--accent-glow)">+</span>
+      </summary>
+      <p style="color:var(--gray);margin-top:14px;line-height:1.8;font-size:0.92rem">نعم! نرحب بالزيارات خلال أوقات العمل الرسمية من 10 صباحاً حتى 6 مساءً يومياً. ننصح بالتنسيق مسبقاً عبر الهاتف.</p>
+    </details>
+    <details style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:22px;cursor:pointer">
+      <summary style="color:var(--white);font-weight:700;font-family:'Cairo',sans-serif;list-style:none;display:flex;justify-content:space-between;align-items:center">
+        ما هي متطلبات التطعيم للإقامة؟
+        <span style="color:var(--accent-glow)">+</span>
+      </summary>
+      <p style="color:var(--gray);margin-top:14px;line-height:1.8;font-size:0.92rem">يشترط أن يكون كلبك محصناً بشكل كامل (داء الكلب، بارفوفيروس، التهاب الكبد، الكينيل كوف). يرجى إحضار سجل التطعيمات عند الوصول.</p>
+    </details>
+    <details style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:22px;cursor:pointer">
+      <summary style="color:var(--white);font-weight:700;font-family:'Cairo',sans-serif;list-style:none;display:flex;justify-content:space-between;align-items:center">
+        هل تتعاملون مع جميع السلالات والأحجام؟
+        <span style="color:var(--accent-glow)">+</span>
+      </summary>
+      <p style="color:var(--gray);margin-top:14px;line-height:1.8;font-size:0.92rem">بالتأكيد! نستقبل جميع أنواع وأحجام الكلاب. لدينا غرف وخدمات مناسبة لكل السلالات من أصغر الكلاب إلى أكبرها.</p>
+    </details>
+    <details style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:22px;cursor:pointer">
+      <summary style="color:var(--white);font-weight:700;font-family:'Cairo',sans-serif;list-style:none;display:flex;justify-content:space-between;align-items:center">
+        ما هي سياسة الإلغاء والاسترداد؟
+        <span style="color:var(--accent-glow)">+</span>
+      </summary>
+      <p style="color:var(--gray);margin-top:14px;line-height:1.8;font-size:0.92rem">يمكنك إلغاء حجزك مجاناً قبل 48 ساعة من موعد الوصول. الإلغاء خلال 24 ساعة يستلزم دفع 50% من قيمة الحجز. في حالات الطوارئ، نتعامل بمرونة تامة.</p>
+    </details>
+  </div>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2> Loving Homes</h2>
+      <p>المكان الأول لرعاية كلبك في هونج كونج</p>
+    </div>
+    <div class="footer-links">
+      <a href="rooms.html">الغرف</a>
+      <a href="spa.html">المنتجع</a>
+      <a href="vet.html">الطب البيطري</a>
+      <a href="outdoor.html">الأنشطة</a>
+      <a href="packages.html">الحزم</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="social">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="images/instaa.jpg" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="images/face.jpg" alt="facebook" class="social-icon">
+  </a>
+  <a href="https://www.x.com" target="_blank">
+    <img src="images/x.jpg" alt="Twitter" class="social-icon">
+  </a>
+    </div>
+    <p class="copyright">© 2026 Loving Homes — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<!-- SEARCH BAR -->
+<div id="searchOverlay" style="display:none;position:fixed;inset:0;background:rgba(5,13,26,0.92);z-index:9000;backdrop-filter:blur(12px);align-items:flex-start;justify-content:center;padding-top:120px">
+  <div style="width:100%;max-width:600px;padding:0 20px">
+    <div style="position:relative">
+      <input id="searchInput" type="text" placeholder="ابحث في الموقع..." 
+        style="width:100%;padding:16px 50px 16px 20px;background:rgba(255,255,255,0.08);border:1px solid rgba(59,130,246,0.4);border-radius:14px;color:#fff;font-family:'Tajawal',sans-serif;font-size:1.1rem;outline:none;direction:rtl">
+      <span onclick="closeSearch()" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);cursor:pointer;color:#6b7a99;font-size:1.2rem">✕</span>
+    </div>
+    <div id="searchResults" style="margin-top:16px;display:flex;flex-direction:column;gap:10px"></div>
+    <p style="color:#6b7a99;font-size:0.82rem;margin-top:18px;text-align:center">اضغط ESC للإغلاق</p>
+  </div>
+</div>
+<div id="sideToolbar">
+  <button class="tool-btn" id="btnZoomIn"    data-tip="تكبير">＋</button>
+  <div style="text-align:center;font-size:0.65rem;color:var(--gray)" id="fontSizeLabel">100%</div>
+  <button class="tool-btn" id="btnZoomOut"   data-tip="تصغير">－</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTheme"     data-tip="الوضع الفاتح">☀️</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTTS"       data-tip="قراءة النص بصوت">🔊</button>
+  <div class="tool-divider"></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الغرف والمرافق — Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+ <button onclick="openSearch()">🔍</button>
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo1.png" alt="Loving Homes"></a>
+  </div>
+  <button onclick="openSearch()" style="position:absolute;left:110px;background:rgba(255,255,255,0.07);border:1px solid rgba(59,130,246,0.25);border-radius:10px;padding:9px 14px;color:#ccdaf7;font-size:1rem;cursor:pointer;transition:all 0.3s" title="بحث">🔍</button>
+  <div class="site-title">
+    <h1> Loving Homes</h1>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="rooms.html">الغرف والمرافق</a>
+  <a href="spa.html">صالون الحلاقة والمنتجع</a>
+  <a href="vet.html">الخدمات البيطرية</a>
+  <a href="outdoor.html">الأنشطة الخارجية</a>
+  <a href="packages.html">الحزم والعروض</a>
+  <a href="custom.html">الحزم المخصصة</a>
+  <a href="contact.html">التواصل معنا</a>
+</nav>
+
+<!-- PAGE HEADER -->
+<main>
+<div class="page-header">
+  <div class="section-tag">إقامة فاخرة</div>
+  <h2 class="section-title">غرف الإقامة في الفندق</h2>
+  <p>غرف مصممة بعناية لتوفير أقصى درجات الراحة والأمان لكلبك أثناء غيابك</p>
+  <div class="divider"></div>
+</div>
+
+<!-- ROOMS GRID -->
+<div class="rooms">
+
+  <div class="room-card fade-in">
+    <div class="badge">الأكثر طلباً</div>
+    <img src="images/room3.jpg" alt="الغرفة الكلاسيكية">
+    <div class="room-info">
+      <h3>الغرفة الكلاسيكية</h3>
+      <p>غرفة مريحة ومصممة بشكل احترافي لإقامة الكلاب في بيئة هادئة وآمنة. مجهزة بنظام تدفئة وتبريد تحت الأرضية للحفاظ على درجة الحرارة المثالية طوال الوقت، مع شاشة تلفزيون تعرض محتوى مريحاً ومسلياً.</p>
+      <div class="room-features">
+        <span class="room-feat-tag"> تدفئة تحت الأرضية</span>
+        <span class="room-feat-tag"> شاشة تلفزيون</span>
+        <span class="room-feat-tag"> تنظيف يومي</span>
+        <span class="room-feat-tag"> وجبات منتظمة</span>
+      </div>
+      <div class="room-bottom">
+        <span class="price">30$ <small>/ ليلة</small></span>
+        <button onclick="openBooking('الغرفة الكلاسيكية')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="room-card fade-in" style="animation-delay:0.15s">
+    <div class="badge" style="background:linear-gradient(135deg,#c9a84c,#f0c96a);color:#0a1628">مميزة</div>
+    <img src="images/room2.jpg" alt="الغرفة المميزة">
+    <div class="room-info">
+      <h3>الغرفة المميزة</h3>
+      <p>مساحة أكبر وتجهيزات إضافية لكلبك. تتميز بمنطقة نوم فاخرة مع فراش خاص من الدرجة الأولى، إضافة إلى مساحة لعب داخلية صغيرة ومتابعة شخصية من أحد المختصين.</p>
+      <div class="room-features">
+        <span class="room-feat-tag"> تدفئة تحت الأرضية</span>
+        <span class="room-feat-tag"> شاشة HD</span>
+        <span class="room-feat-tag"> حمام يومي</span>
+        <span class="room-feat-tag"> منطقة لعب</span>
+        <span class="room-feat-tag"> مراقبة شخصية</span>
+      </div>
+      <div class="room-bottom">
+        <span class="price">45$ <small>/ ليلة</small></span>
+        <button onclick="openBooking('الغرفة المميزة')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="room-card fade-in" style="animation-delay:0.3s">
+    <img src="images/room1.jpg" alt="الغرفة الفاخرة">
+    <div class="room-info">
+      <h3>الغرفة الفاخرة</h3>
+      <p>أعلى مستوى من الراحة الممكنة لكلبك. غرفة فسيحة ومجهزة بفراش فاخر، إضاءة قابلة للتعديل، موسيقى استرخاء، رعاية فردية 24/7 من خبراء رعاية الحيوانات، وكاميرا حية تتيح لك متابعة كلبك في أي وقت.</p>
+      <div class="room-features">
+        <span class="room-feat-tag"> تحكم ذكي بالمناخ</span>
+        <span class="room-feat-tag"> شاشة 4K</span>
+        <span class="room-feat-tag"> موسيقى استرخاء</span>
+        <span class="room-feat-tag"> مراقبة مباشرة</span>
+        <span class="room-feat-tag"> رعاية VIP</span>
+        <span class="room-feat-tag"> حمامان يومياً</span>
+      </div>
+      <div class="room-bottom">
+        <span class="price">60$ <small>/ ليلة</small></span>
+        <button onclick="openBooking('الغرفة الفاخرة')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- INFO SECTION -->
+<div style="max-width:1200px;margin:0 auto 60px;padding:0 40px">
+  <div style="background:rgba(59,130,246,0.07);border:1px solid rgba(59,130,246,0.2);border-radius:18px;padding:35px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;text-align:center">
+    <div class="fade-in">
+      <h4 style="color:var(--white);font-family:'Cairo',sans-serif;margin-bottom:8px">أمان تام</h4>
+      <p style="color:var(--gray);font-size:0.85rem;line-height:1.7">كاميرات مراقبة وحراسة مدربة على مدار الساعة لضمان أمان كلبك</p>
+    </div>
+    <div class="fade-in" style="animation-delay:0.1s">
+      <h4 style="color:var(--white);font-family:'Cairo',sans-serif;margin-bottom:8px">تغذية صحية</h4>
+      <p style="color:var(--gray);font-size:0.85rem;line-height:1.7">وجبات طازجة ومتوازنة مخصصة لكل كلب حسب سلالته وعمره واحتياجاته</p>
+    </div>
+    <div class="fade-in" style="animation-delay:0.2s">
+      <h4 style="color:var(--white);font-family:'Cairo',sans-serif;margin-bottom:8px">تحديثات يومية</h4>
+      <p style="color:var(--gray);font-size:0.85rem;line-height:1.7">نرسل لك صور وتحديثات يومية عن حالة كلبك لتطمئن في أي وقت</p>
+    </div>
+    <div class="fade-in" style="animation-delay:0.3s">
+      <h4 style="color:var(--white);font-family:'Cairo',sans-serif;margin-bottom:8px">خدمة التوصيل</h4>
+      <p style="color:var(--gray);font-size:0.85rem;line-height:1.7">نوفر خدمة الاصطحاب والتوصيل من وإلى الفندق براحة تامة</p>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- BOOKING MODAL -->
+<div id="bookingModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeBooking()">✕</span>
+    <h2>🛏️ حجز غرفة</h2>
+    <form onsubmit="confirmBooking(event)">
+      <input type="text" placeholder="اسم المالك" required>
+      <input type="text" placeholder="اسم الكلب" required>
+      <input type="text" placeholder="سلالة الكلب" required>
+      <label>تاريخ الوصول</label>
+      <input type="date" required>
+      <label>تاريخ المغادرة</label>
+      <input type="date" required>
+      <label>الغرفة المختارة</label>
+      <select id="roomSelect">
+        <option>الغرفة الكلاسيكية</option>
+        <option>الغرفة المميزة</option>
+        <option>الغرفة الفاخرة</option>
+      </select>
+      <button type="submit">✅ تأكيد الحجز</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2> Loving Homes</h2>
+      <p>المكان الأول لرعاية كلبك في هونج كونج</p>
+    </div>
+        <div class="footer-links">
+      <a href="rooms.html">الغرف</a>
+      <a href="spa.html">المنتجع</a>
+      <a href="vet.html">الطب البيطري</a>
+      <a href="outdoor.html">الأنشطة</a>
+      <a href="packages.html">الحزم</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="social">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="images/instaa.jpg" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="images/face.jpg" alt="facebook" class="social-icon">
+  </a>
+  <a href="https://www.x.com" target="_blank">
+    <img src="images/x.jpg" alt="Twitter" class="social-icon">
+  </a>
+    </div>
+    <p class="copyright">© 2026 Loving Homes — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+
+<div id="searchOverlay">
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="ابحث هنا..." oninput="performSearch()">
+    <div id="searchResults"></div>
+    <button onclick="closeSearch()">إغلاق</button>
+  </div>
+</div>
+
+<div id="sideToolbar">
+  <button class="tool-btn" id="btnZoomIn"    data-tip="تكبير">＋</button>
+  <div style="text-align:center;font-size:0.65rem;color:var(--gray)" id="fontSizeLabel">100%</div>
+  <button class="tool-btn" id="btnZoomOut"   data-tip="تصغير">－</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTheme"     data-tip="الوضع الفاتح">☀️</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTTS"       data-tip="قراءة النص بصوت">🔊</button>
+  <div class="tool-divider"></div>
+</div>
+</body>
+</html>

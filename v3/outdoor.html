@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الأنشطة الخارجية — Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo1.png" alt="Loving Homes"></a>
+  </div>
+  <button onclick="openSearch()" style="position:absolute;left:110px;background:rgba(255,255,255,0.07);border:1px solid rgba(59,130,246,0.25);border-radius:10px;padding:9px 14px;color:#ccdaf7;font-size:1rem;cursor:pointer;transition:all 0.3s" title="بحث">🔍</button>
+  <div class="site-title">
+    <h1> Loving Homes</h1>
+  </div>
+</header>
+
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="rooms.html">الغرف والمرافق</a>
+  <a href="spa.html">صالون الحلاقة والمنتجع</a>
+  <a href="vet.html">الخدمات البيطرية</a>
+  <a href="outdoor.html">الأنشطة الخارجية</a>
+  <a href="packages.html">الحزم والعروض</a>
+  <a href="custom.html">الحزم المخصصة</a>
+  <a href="contact.html">التواصل معنا</a>
+</nav>
+
+<main>
+<div class="page-header">
+  <div class="section-tag">طبيعة ونشاط</div>
+  <h2 class="section-title">المراعي والأنشطة الخارجية</h2>
+  <p>مساحات خضراء واسعة وأنشطة متنوعة لإبقاء كلبك نشيطاً ومرحاً وسعيداً في الهواء الطلق</p>
+  <div class="divider"></div>
+</div>
+
+<div class="outdoor-container">
+
+  <div class="outdoor-card fade-in">
+    <img src="images/natrul.jpg" alt="مراعي العشب">
+    <div class="outdoor-body">
+      <h3> مراعي العشب الطبيعي</h3>
+      <p>مساحات خضراء واسعة من العشب الطبيعي المجهز خصيصاً للكلاب. تتيح للكلاب الجري والقفز واللعب بحرية كاملة في بيئة آمنة ومحاطة بسياج واقٍ. يراقب فريقنا الكلاب باستمرار طوال فترة اللعب.</p>
+      <button onclick="openOutdoorBooking('مراعي العشب الطبيعي')">احجز النشاط</button>
+    </div>
+  </div>
+
+  <div class="outdoor-card fade-in" style="animation-delay:0.15s">
+    <img src="images/walk.jpg" alt="مسار المشي">
+    <div class="outdoor-body">
+      <h3> مسار المشي الخارجي</h3>
+      <p>مسار طبيعي آمن يمتد عبر حديقة هادئة وجميلة، مجهز بجلسات استراحة ومحطات مياه. مناسب لجميع الكلاب بغض النظر عن حجمها أو سلالتها. يُفضل أصحاب الكلاب المرافقة للتمتع بالوقت المشترك.</p>
+      <button onclick="openOutdoorBooking('مسار المشي الخارجي')">احجز النشاط</button>
+    </div>
+  </div>
+
+  <div class="outdoor-card fade-in" style="animation-delay:0.3s">
+    <img src="images/play.jpg" alt="تدريب">
+    <div class="outdoor-body">
+      <h3> أنشطة التدريب والتسلية</h3>
+      <p>جلسات تدريب ممتعة يقودها مدربون متخصصون تجمع بين اللعب والتعلم. تشمل تمارين الانتباه والطاعة، ألعاب الإحضار، والعقبات الترفيهية لتطوير قدرات كلبك وتعزيز ثقته بنفسه.</p>
+      <button onclick="openOutdoorBooking('أنشطة التدريب والتسلية')">احجز النشاط</button>
+    </div>
+  </div>
+
+</div>
+
+<div style="max-width:1000px;margin:0 auto 60px;padding:0 40px">
+  <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:40px">
+    <h3 style="color:var(--white);font-family:'Cairo',sans-serif;font-size:1.5rem;font-weight:800;text-align:center;margin-bottom:30px"> جدول الأنشطة اليومي</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px">
+      <div class="fade-in" style="background:rgba(59,130,246,0.07);border:1px solid rgba(59,130,246,0.15);border-radius:12px;padding:20px;text-align:center">
+        <div style="color:var(--accent-glow);font-size:0.8rem;font-weight:700;margin-bottom:5px">الصباح</div>
+        <div style="color:var(--gold-light);font-weight:700;font-size:1.1rem;margin-bottom:5px">7:00 — 9:00</div>
+        <div style="color:var(--light-2);font-size:0.88rem">مشي صباحي ومراعي عشب</div>
+      </div>
+      <div class="fade-in" style="background:rgba(59,130,246,0.07);border:1px solid rgba(59,130,246,0.15);border-radius:12px;padding:20px;text-align:center;animation-delay:0.1s">
+        <div style="color:var(--accent-glow);font-size:0.8rem;font-weight:700;margin-bottom:5px">الضحى</div>
+        <div style="color:var(--gold-light);font-weight:700;font-size:1.1rem;margin-bottom:5px">10:00 — 12:00</div>
+        <div style="color:var(--light-2);font-size:0.88rem">جلسات تدريب وتسلية</div>
+      </div>
+      <div class="fade-in" style="background:rgba(59,130,246,0.07);border:1px solid rgba(59,130,246,0.15);border-radius:12px;padding:20px;text-align:center;animation-delay:0.2s">
+        <div style="color:var(--accent-glow);font-size:0.8rem;font-weight:700;margin-bottom:5px">بعد الظهر</div>
+        <div style="color:var(--gold-light);font-weight:700;font-size:1.1rem;margin-bottom:5px">3:00 — 5:00</div>
+        <div style="color:var(--light-2);font-size:0.88rem">لعب حر في المراعي</div>
+      </div>
+      <div class="fade-in" style="background:rgba(59,130,246,0.07);border:1px solid rgba(59,130,246,0.15);border-radius:12px;padding:20px;text-align:center;animation-delay:0.3s">
+        <div style="color:var(--accent-glow);font-size:0.8rem;font-weight:700;margin-bottom:5px">المساء</div>
+        <div style="color:var(--gold-light);font-weight:700;font-size:1.1rem;margin-bottom:5px">6:00 — 7:00</div>
+        <div style="color:var(--light-2);font-size:0.88rem">مشي مسائي هادئ</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<div id="outdoorModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeOutdoorBooking()">✕</span>
+    <h2> حجز نشاط خارجي</h2>
+    <form onsubmit="confirmOutdoorBooking(event)">
+      <input type="text" placeholder="اسم المالك" required>
+      <input type="text" placeholder="اسم الكلب" required>
+      <label>تاريخ النشاط</label>
+      <input type="date" required>
+      <label>النشاط المختار</label>
+      <select id="outdoorSelect">
+        <option>مراعي العشب الطبيعي</option>
+        <option>مسار المشي الخارجي</option>
+        <option>أنشطة التدريب والتسلية</option>
+      </select>
+      <button type="submit"> تأكيد الحجز</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2> Loving Homes</h2>
+      <p>المكان الأول لرعاية كلبك في هونج كونج</p>
+    </div>
+        <div class="footer-links">
+      <a href="rooms.html">الغرف</a>
+      <a href="spa.html">المنتجع</a>
+      <a href="vet.html">الطب البيطري</a>
+      <a href="outdoor.html">الأنشطة</a>
+      <a href="packages.html">الحزم</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="social">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="images/instaa.jpg" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="images/face.jpg" alt="facebook" class="social-icon">
+  </a>
+  <a href="https://www.x.com" target="_blank">
+    <img src="images/x.jpg" alt="Twitter" class="social-icon">
+  </a>
+    </div>
+    <p class="copyright">© 2026 Loving Homes — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+<div id="searchOverlay" style="display:none;position:fixed;inset:0;background:rgba(5,13,26,0.92);z-index:9000;backdrop-filter:blur(12px);align-items:flex-start;justify-content:center;padding-top:120px">
+  <div style="width:100%;max-width:600px;padding:0 20px">
+    <div style="position:relative">
+      <input id="searchInput" type="text" placeholder="ابحث في الموقع..." 
+        style="width:100%;padding:16px 50px 16px 20px;background:rgba(255,255,255,0.08);border:1px solid rgba(59,130,246,0.4);border-radius:14px;color:#fff;font-family:'Tajawal',sans-serif;font-size:1.1rem;outline:none;direction:rtl">
+      <span onclick="closeSearch()" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);cursor:pointer;color:#6b7a99;font-size:1.2rem">✕</span>
+    </div>
+    <div id="searchResults" style="margin-top:16px;display:flex;flex-direction:column;gap:10px"></div>
+    <p style="color:#6b7a99;font-size:0.82rem;margin-top:18px;text-align:center">اضغط ESC للإغلاق</p>
+  </div>
+</div>
+
+<div id="sideToolbar">
+  <button class="tool-btn" id="btnZoomIn"    data-tip="تكبير">＋</button>
+  <div style="text-align:center;font-size:0.65rem;color:var(--gray)" id="fontSizeLabel">100%</div>
+  <button class="tool-btn" id="btnZoomOut"   data-tip="تصغير">－</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTheme"     data-tip="الوضع الفاتح">☀️</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTTS"       data-tip="قراءة النص بصوت">🔊</button>
+  <div class="tool-divider"></div>
+</div>
+</body>
+</html>

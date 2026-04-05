@@ -1,0 +1,107 @@
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#0a1628;color:#fff;direction:rtl}
+body.light-mode{background:#fff;color:#000}
+header,nav,footer{background:#0d2144}
+body.light-mode header,body.light-mode nav,body.light-mode footer{background:#fff}
+header{padding:15px;text-align:center;position:sticky;top:0;border-bottom:1px solid #2b4c7e;z-index:1000}
+.logo{position:absolute;right:20px;top:10px}
+.logo img,.social-icon{border-radius:50%}
+.logo img{width:55px;height:55px;border:2px solid #3b82f6}
+.site-title h1{margin:0;font-size:28px}
+nav{text-align:center;padding:10px;border-bottom:1px solid #243b63}
+nav a,.btn-primary,.btn-outline{text-decoration:none;display:inline-block;margin:5px}
+nav a{color:#dbe7ff;margin:6px;padding:8px 12px;border-radius:6px}
+nav a:hover,button:hover,.footer-links a:hover,footer a:hover,#searchResults a:hover{background:#2563b8;color:#fff}
+main{padding-bottom:30px}
+
+.intro-section,.page-header,.section-title-main,.section-desc,.reviews,.testimonials-section,.video-section{text-align:center}
+.intro-section{padding:80px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.intro-badge,.section-tag{display:inline-block;background:#16345f;color:#8ec5ff;border-radius:20px}
+.intro-badge{padding:8px 16px;margin-bottom:20px;font-size:14px}
+.intro-title{font-size:38px;margin-bottom:15px}
+.intro-subtitle,.section-desc{color:#b8c7df;max-width:700px;margin:auto;line-height:1.8}
+.intro-actions{margin-top:25px}
+.intro-badge,.intro-title,.intro-subtitle,.intro-actions{text-align:center!important;margin-inline:auto}
+.page-header{padding:50px 20px 20px}
+.section-title,.section-title-main{font-size:32px;margin:10px 0}
+.divider{width:60px;height:2px;background:#3b82f6;margin:15px auto 0}
+
+.btn-primary,button{background:#2563b8;color:#fff}
+.btn-primary,.btn-outline{padding:12px 24px;border-radius:8px}
+.btn-outline{background:transparent;border:1px solid #3b82f6}
+button{border:none;padding:10px 18px;border-radius:8px;cursor:pointer}
+
+.rooms,.services,.vet-container,.outdoor-container,.packages-container{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px;align-items:start}
+.features-grid{display:grid;grid-template-columns:repeat(3,minmax(260px,340px));gap:20px;padding:30px;justify-content:center;align-items:start;max-width:1200px;margin:auto}
+.contact-section,.custom-section{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:30px;max-width:1200px;margin:auto}
+.footer-inner{max-width:1200px;margin:auto}
+
+.room-card,.service,.vet-card,.outdoor-card,.package-card,.feature-card,.contact-info-card,.contact-form-card,.custom-info-card,.custom-form-card,.modal-content,.review,.testimonial-card{background:#132642;border:1px solid #28456f;border-radius:14px}
+.room-card,.service,.vet-card,.outdoor-card,.package-card{overflow:hidden}
+.feature-card,.contact-info-card,.contact-form-card,.custom-info-card,.custom-form-card,.testimonial-card{padding:20px}
+.feature-card{color:#fff;text-decoration:none;min-height:180px;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
+.contact-info-card,.custom-info-card{margin-bottom:15px}
+.room-card img,.service img,.vet-card img,.outdoor-card img,.package-card img{width:100%;height:220px;object-fit:cover}
+.room-info,.service-body,.vet-body,.outdoor-body,.pkg-body{padding:20px}
+.price,.pkg-price{color:#f0c96a;font-weight:bold;font-size:20px}
+
+.form-group{margin-bottom:15px}
+.form-group label{display:block;margin-bottom:6px}
+.form-group input,.form-group textarea,#searchOverlay input,#searchInput{width:100%;padding:10px 12px;border-radius:8px;border:1px solid #3b4f70;background:#0f1f38;color:#fff;box-sizing:border-box;outline:none}
+.form-group textarea{min-height:120px}
+body.light-mode input,body.light-mode textarea{background:#fff;color:#000}
+.submit-btn{width:100%;margin-top:10px}
+
+footer{text-align:center;padding:25px 15px;margin-top:40px;border-top:1px solid #243b63}
+.footer-links a,footer a{color:#dbe7ff!important;text-decoration:none}
+.social-icon{width:32px;height:32px;margin:5px}
+
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);justify-content:center;align-items:center;z-index:3000}
+.modal-content{padding:25px;width:90%;max-width:500px}
+.close{float:left;cursor:pointer;font-size:22px}
+.fade-in{opacity:1}
+
+header>button[onclick="openSearch()"]{position:absolute!important;left:110px!important;right:auto!important;top:22px!important;z-index:1001}
+#searchOverlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);justify-content:center;align-items:center;z-index:4000}
+#searchOverlay.active{display:flex}
+.search-box{background:#132642;padding:20px;border-radius:12px;width:90%;max-width:420px;text-align:center;border:1px solid #28456f}
+#searchInput{margin-bottom:10px}
+#searchResults{margin-top:10px;text-align:right;display:flex;flex-direction:column;gap:8px}
+#searchResults a{color:#8ec5ff;text-decoration:none}
+
+#sideToolbar,#toggleSidebarBtn{position:fixed;left:18px;right:auto;top:50%;transform:translateY(-50%)}
+#sideToolbar{z-index:5000;display:flex;flex-direction:column;gap:8px}
+#toggleSidebarBtn{z-index:5001}
+#sideToolbar .tool-divider,#sideToolbar hr,#sideToolbar .divider{width:100%;height:1px;border:0;background:rgba(255,255,255,.12);margin:2px 0;display:block}
+#sideToolbar button,#toggleSidebarBtn{width:58px;height:48px;padding:0;display:flex;align-items:center;justify-content:center;border-radius:10px}
+
+.video-section{padding:50px 20px}
+.video-section video{width:80%;max-width:700px}
+
+.reviews{padding:40px 20px}
+.reviews-box,.testimonials-grid{display:grid;gap:15px;max-width:900px;margin:auto}
+.reviews-box{grid-template-columns:repeat(3,1fr)}
+.review{padding:15px;border-radius:10px}
+.review span,.stars{display:block;margin:8px 0;color:gold}
+.review small,.reviewer-info span{color:#b8c7df;font-size:12px}
+
+.testimonials-section{padding:60px 20px}
+.section-header{margin-bottom:30px}
+.testimonials-grid{grid-template-columns:repeat(3,1fr);gap:20px;max-width:1200px}
+.testimonial-card{transition:.3s}
+.testimonial-card:hover{transform:translateY(-5px)}
+.stars{font-size:18px;margin-bottom:10px}
+.reviewer{display:flex;align-items:center;gap:10px;margin-top:15px}
+.reviewer-avatar{width:40px;height:40px;background:#3b82f6;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:bold}
+
+@media (max-width:992px){
+.rooms,.services,.vet-container,.outdoor-container,.packages-container,.reviews-box,.testimonials-grid{grid-template-columns:repeat(2,1fr)}
+.features-grid{grid-template-columns:repeat(2,minmax(260px,340px))}
+}
+
+@media (max-width:768px){
+.contact-section,.custom-section{grid-template-columns:1fr}
+.rooms,.services,.vet-container,.outdoor-container,.packages-container,.features-grid,.reviews-box,.testimonials-grid{grid-template-columns:1fr;padding:20px}
+.features-grid{justify-content:stretch}
+.intro-title{font-size:28px}
+.section-title,.section-title-main{font-size:26px}
+}

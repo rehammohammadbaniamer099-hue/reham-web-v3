@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الخدمات البيطرية — Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <a href="index.html"><img src="images/logo1.png" alt="Loving Homes"></a>
+  </div>
+  <button onclick="openSearch()" style="position:absolute;left:110px;background:rgba(255,255,255,0.07);border:1px solid rgba(59,130,246,0.25);border-radius:10px;padding:9px 14px;color:#ccdaf7;font-size:1rem;cursor:pointer;transition:all 0.3s" title="بحث">🔍</button>
+  <div class="site-title">
+    <h1> Loving Homes</h1>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+  <a href="index.html">الرئيسية</a>
+  <a href="rooms.html">الغرف والمرافق</a>
+  <a href="spa.html">صالون الحلاقة والمنتجع</a>
+  <a href="vet.html">الخدمات البيطرية</a>
+  <a href="outdoor.html">الأنشطة الخارجية</a>
+  <a href="packages.html">الحزم والعروض</a>
+  <a href="custom.html">الحزم المخصصة</a>
+  <a href="contact.html">التواصل معنا</a>
+</nav>
+
+<main>
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="section-tag">صحة وسلامة</div>
+  <h2 class="section-title">الخدمات البيطرية والتوصيل</h2>
+  <p>فريق طبي بيطري متخصص متوفر على مدار 24 ساعة لضمان أعلى مستويات الرعاية الصحية لكلبك</p>
+  <div class="divider"></div>
+</div>
+
+<!-- VET CARDS -->
+<div class="vet-container">
+
+  <div class="vet-card fade-in">
+    <img src="images/doc.jpg" alt="Dr. John Smaith  ">
+    <div class="vet-body">
+      <h3>Dr. John Smaith</h3>
+      <div class="vet-specialty"> الفحوصات الوقائية والدورية</div>
+      <p>متخصص في الطب الوقائي ومتابعة الحالات الصحية المزمنة. حاصل على شهادة دكتوراه في الطب البيطري من جامعة هونج كونج مع خبرة تتجاوز 10 سنوات في رعاية الكلاب.</p>
+      <div class="vet-bottom">
+        <span class="price">25$ <small>/ استشارة</small></span>
+        <button onclick="openVetBooking('Dr. John Smaith ')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="vet-card fade-in" style="animation-delay:0.15s">
+    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Dr. Sarah Wilson ">
+    <div class="vet-body">
+      <h3>Dr. Sarah Wilson</h3>
+      <div class="vet-specialty"> الرعاية الطارئة والعلاج الفوري</div>
+      <p>متخصصة في حالات الطوارئ البيطرية وعلاج الحيوانات في الحالات الحرجة. تتميز بخبرة واسعة في التشخيص السريع وتقديم العلاج الفوري للحيوانات الأليفة بكل حنان ومهنية.</p>
+      <div class="vet-bottom">
+        <span class="price">30$ <small>/ استشارة</small></span>
+        <button onclick="openVetBooking('Dr. Sarah Wilson')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="vet-card fade-in" style="animation-delay:0.3s">
+    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600" alt="Dr. David Miller ">
+    <div class="vet-body">
+      <h3>Dr. David Miller</h3>
+      <div class="vet-specialty"> التطعيمات والجراحة البسيطة</div>
+      <p>متخصص في التطعيمات الوقائية والعمليات الجراحية البسيطة والمتوسطة. يتبع أحدث البروتوكولات الطبية الدولية لضمان سلامة الكلب قبل وأثناء وبعد أي إجراء طبي.</p>
+      <div class="vet-bottom">
+        <span class="price">35$ <small>/ استشارة</small></span>
+        <button onclick="openVetBooking('Dr. David Miller')">احجز الآن</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- DELIVERY SECTION -->
+<div style="max-width:1100px;margin:0 auto 60px;padding:0 40px">
+  <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:18px;padding:40px">
+    <div style="text-align:center;margin-bottom:35px">
+      <div class="section-tag">خدمة إضافية</div>
+      <h3 style="color:var(--white);font-family:'Cairo',sans-serif;font-size:1.7rem;font-weight:800;margin-top:12px"> خدمة التوصيل</h3>
+      <p style="color:var(--gray);max-width:600px;margin:12px auto 0;line-height:1.8">نوفر خدمة الاصطحاب والتوصيل من وإلى الفندق في جميع أنحاء هونج كونج، مع سيارات مجهزة خصيصاً لنقل الكلاب بأمان وراحة</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center">
+      <div class="fade-in" style="padding:20px;background:rgba(59,130,246,0.06);border-radius:14px;border:1px solid rgba(59,130,246,0.15)">
+        <h4 style="color:var(--white);font-family:'Cairo',sans-serif;margin-bottom:8px">تغطية واسعة</h4>
+        <p style="color:var(--gray);font-size:0.85rem;line-height:1.6">نغطي جميع مناطق هونج كونج كونج وكولون والجزر</p>
+      </div>
+      <div class="fade-in" style="padding:20px;background:rgba(59,130,246,0.06);border-radius:14px;border:1px solid rgba(59,130,246,0.15);animation-delay:0.1s">
+        <h4 style="color:var(--white);font-family:'Cairo',sans-serif;margin-bottom:8px">نقل آمن</h4>
+        <p style="color:var(--gray);font-size:0.85rem;line-height:1.6">سيارات مجهزة بقفص أمان ومكيفة هواء لراحة كلبك</p>
+      </div>
+      <div class="fade-in" style="padding:20px;background:rgba(59,130,246,0.06);border-radius:14px;border:1px solid rgba(59,130,246,0.15);animation-delay:0.2s">
+        <h4 style="color:var(--white);font-family:'Cairo',sans-serif;margin-bottom:8px">في الوقت المحدد</h4>
+        <p style="color:var(--gray);font-size:0.85rem;line-height:1.6">التزام تام بالمواعيد مع إمكانية التتبع المباشر</p>
+      </div>
+      <div class="fade-in" style="padding:20px;background:rgba(59,130,246,0.06);border-radius:14px;border:1px solid rgba(59,130,246,0.15);animation-delay:0.3s">
+        <h4 style="color:var(--white);font-family:'Cairo',sans-serif;margin-bottom:8px">أسعار معقولة</h4>
+        <p style="color:var(--gray);font-size:0.85rem;line-height:1.6">تبدأ من 15$ للرحلة الواحدة داخل المدينة</p>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<!-- VET BOOKING MODAL -->
+<div id="vetModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeVetBooking()">✕</span>
+    <h2> حجز استشارة بيطرية</h2>
+    <form onsubmit="confirmVetBooking(event)">
+      <input type="text" placeholder="اسم المالك" required>
+      <input type="text" placeholder="اسم الكلب" required>
+      <input type="text" placeholder="سبب الاستشارة" required>
+      <label>تاريخ الاستشارة</label>
+      <input type="date" required>
+      <label>الطبيب المختار</label>
+      <select id="vetSelect">
+        <option>Dr. John Smaith</option>
+        <option>Dr. Sarah Wilson </option>
+        <option>Dr. David Miller</option>
+      </select>
+      <button type="submit"> تأكيد الحجز</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <h2> Loving Homes</h2>
+      <p>المكان الأول لرعاية كلبك في هونج كونج</p>
+    </div>
+        <div class="footer-links">
+      <a href="rooms.html">الغرف</a>
+      <a href="spa.html">المنتجع</a>
+      <a href="vet.html">الطب البيطري</a>
+      <a href="outdoor.html">الأنشطة</a>
+      <a href="packages.html">الحزم</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+    <div class="social">
+  <a href="https://www.instagram.com" target="_blank">
+    <img src="images/instaa.jpg" alt="Instagram" class="social-icon">
+  </a>
+  <a href="https://www.facebook.com" target="_blank">
+    <img src="images/face.jpg" alt="facebook" class="social-icon">
+  </a>
+  <a href="https://www.x.com" target="_blank">
+    <img src="images/x.jpg" alt="Twitter" class="social-icon">
+  </a>
+    </div>
+    <p class="copyright">© 2026 Loving Homes — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+
+<!-- SEARCH BAR -->
+<div id="searchOverlay" style="display:none;position:fixed;inset:0;background:rgba(5,13,26,0.92);z-index:9000;backdrop-filter:blur(12px);align-items:flex-start;justify-content:center;padding-top:120px">
+  <div style="width:100%;max-width:600px;padding:0 20px">
+    <div style="position:relative">
+      <input id="searchInput" type="text" placeholder="ابحث في الموقع..." 
+        style="width:100%;padding:16px 50px 16px 20px;background:rgba(255,255,255,0.08);border:1px solid rgba(59,130,246,0.4);border-radius:14px;color:#fff;font-family:'Tajawal',sans-serif;font-size:1.1rem;outline:none;direction:rtl">
+      <span onclick="closeSearch()" style="position:absolute;left:16px;top:50%;transform:translateY(-50%);cursor:pointer;color:#6b7a99;font-size:1.2rem">✕</span>
+    </div>
+    <div id="searchResults" style="margin-top:16px;display:flex;flex-direction:column;gap:10px"></div>
+    <p style="color:#6b7a99;font-size:0.82rem;margin-top:18px;text-align:center">اضغط ESC للإغلاق</p>
+  </div>
+</div>
+
+<div id="sideToolbar">
+  <button class="tool-btn" id="btnZoomIn"    data-tip="تكبير">＋</button>
+  <div style="text-align:center;font-size:0.65rem;color:var(--gray)" id="fontSizeLabel">100%</div>
+  <button class="tool-btn" id="btnZoomOut"   data-tip="تصغير">－</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTheme"     data-tip="الوضع الفاتح">☀️</button>
+  <div class="tool-divider"></div>
+  <button class="tool-btn" id="btnTTS"       data-tip="قراءة النص بصوت">🔊</button>
+  <div class="tool-divider"></div>
+</div>
+</body>
+</html>
